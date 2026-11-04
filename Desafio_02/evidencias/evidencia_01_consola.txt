@@ -1,0 +1,44 @@
+┌──(kali㉿kali)-[~/Downloads/desafio_strings-file]
+└─$ cd "/home/kali/Downloads/desafio_strings-file/"
+
+┌──(kali㉿kali)-[~/Downloads/desafio_strings-file]
+└─$ file evidence.bin
+evidence.bin: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically
+linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=f9fb0fca9718bba228a0086c9c61b1b821657f99,
+for GNU/Linux 3.2.0, not stripped
+
+┌──(kali㉿kali)-[~/Downloads/desafio_strings-file]
+└─$ strings evidence.bin | grep "FLAG"
+SENUELO_FLAG{esta_no_es_la_flag_real}
+SENUELO_FLAG{sigue_buscando}
+FLAG{esta_no_es_la_respuesta_final}
+FLAG{ELF_DESCUBIERTO}
+FLAG_FINAL=FLAG{STRINGS_ENCONTRO_LA_EVIDENCIA}
+
+┌──(kali㉿kali)-[~/Downloads/desafio_strings-file]
+└─$ strings evidence.bin
+[... salida completa de strings, incluye metadatos de la evidencia simulada ...]
+CASO_ID=IR-2026-017
+SISTEMA=LAB-04
+ESTADO=ARCHIVADO
+USUARIO=analista
+SERVIDOR=10.10.20.15
+PUERTO=8080
+ARCHIVO_CONFIG=backup.dat
+URL_ACTUALIZACION=https://laboratorio.local/update
+SENUELO_FLAG{esta_no_es_la_flag_real}
+SENUELO_FLAG{sigue_buscando}
+FLAG{esta_no_es_la_respuesta_final}
+FLAG{ELF_DESCUBIERTO}
+ESTADO_INVESTIGACION=COMPLETA
+La evidencia fue analizada con exito.
+El investigador descubrio que la informacion visible era solo una parte de la evidencia.
+Sigue buscando entre las strings.
+FLAG_FINAL=FLAG{STRINGS_ENCONTRO_LA_EVIDENCIA}
+FIN_DE_LA_INVESTIGACION
+Laboratorio de analisis estatico.
+No hay informacion operativa disponible.
+
+RESULTADO:
+FLAG 1 (intermedia/distractor superado): FLAG{ELF_DESCUBIERTO}
+FLAG 2 (final): FLAG{STRINGS_ENCONTRO_LA_EVIDENCIA}
