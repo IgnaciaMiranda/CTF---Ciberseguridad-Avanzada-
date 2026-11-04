@@ -60,7 +60,7 @@ Cada informe `Informe_CTF_Desafio_XX.docx` desarrolla, en el orden: portada, int
 
 ---
 
-## 🧩 Resumen general de los desafíos
+## Resumen general de los desafíos
 
 | # | Desafío | Técnica principal | Herramientas clave | FLAG obtenida |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Cada informe `Informe_CTF_Desafio_XX.docx` desarrolla, en el orden: portada, int
 
 ---
 
-## ⚙️ Requisitos previos / entorno de trabajo
+## Requisitos previos / entorno de trabajo
 
 - **Sistema operativo:** Kali Linux (o distribución equivalente orientada a pentesting).
 - **Herramientas utilizadas en el conjunto de desafíos:**
